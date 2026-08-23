@@ -8,7 +8,7 @@ export function Calendar({ className, classNames, showOutsideDays = true, locale
     <DayPicker
       locale={locale}
       showOutsideDays={showOutsideDays}
-      className={cn('w-fit bg-encre-clair p-4 text-white', className)}
+      className={cn('w-fit max-w-full bg-encre-clair p-3 text-white sm:p-4', className)}
       classNames={{
         months: 'relative flex flex-col gap-4',
         month: 'flex flex-col gap-4',

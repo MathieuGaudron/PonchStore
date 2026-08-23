@@ -363,7 +363,7 @@ export default function GestionCreneaux() {
           <select
             value={jourFiltre}
             onChange={(e) => setJourFiltre(e.target.value)}
-            className="champ w-auto"
+            className="champ w-auto max-w-full"
           >
             <option value="">Toutes les dates</option>
             {jours.map((jour) => (

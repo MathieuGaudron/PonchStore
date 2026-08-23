@@ -55,7 +55,7 @@ export default function Accueil() {
           <div className="mx-auto max-w-6xl">
             <p className="surtitre text-brume">Grossiste en spiritueux — Île-de-France</p>
 
-            <h1 className="titre-affiche mt-8 max-w-4xl font-display text-5xl leading-[0.95] text-ambre-clair md:text-7xl lg:text-8xl">
+            <h1 className="titre-affiche mt-8 max-w-4xl font-display text-4xl leading-[0.95] text-ambre-clair sm:text-5xl md:text-7xl lg:text-8xl">
               Votre bar approvisionné, sans perdre une soirée
             </h1>
 

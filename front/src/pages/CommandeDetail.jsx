@@ -21,9 +21,9 @@ function heure(valeur) {
 
 function Ligne({ label, children }) {
   return (
-    <div className="flex gap-4 border-b border-trait py-3">
-      <dt className="surtitre w-40 shrink-0 pt-0.5 text-brume">{label}</dt>
-      <dd className="text-graphite">{children}</dd>
+    <div className="flex flex-col gap-1 border-b border-trait py-3 sm:flex-row sm:gap-4">
+      <dt className="surtitre pt-0.5 text-brume sm:w-40 sm:shrink-0">{label}</dt>
+      <dd className="min-w-0 break-words text-graphite">{children}</dd>
     </div>
   )
 }

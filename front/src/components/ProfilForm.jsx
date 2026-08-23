@@ -169,9 +169,9 @@ export default function ProfilForm() {
 
 function Ligne({ label, valeur }) {
   return (
-    <div className="flex gap-4 border-b border-trait py-3">
-      <dt className="surtitre w-44 shrink-0 pt-0.5 text-brume">{label}</dt>
-      <dd className="text-graphite">{valeur || '—'}</dd>
+    <div className="flex flex-col gap-1 border-b border-trait py-3 sm:flex-row sm:gap-4">
+      <dt className="surtitre pt-0.5 text-brume sm:w-44 sm:shrink-0">{label}</dt>
+      <dd className="min-w-0 break-words text-graphite">{valeur || '—'}</dd>
     </div>
   )
 }

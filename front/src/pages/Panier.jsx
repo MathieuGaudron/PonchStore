@@ -95,14 +95,14 @@ export default function Panier() {
                       </p>
                     </div>
 
-                    <div className="ml-auto flex items-center gap-4 sm:gap-6">
+                    <div className="flex w-full flex-wrap items-center justify-between gap-x-4 gap-y-3 sm:ml-auto sm:w-auto sm:flex-nowrap sm:gap-6">
                       <ChampQuantite
                         valeur={l.quantite}
                         onChanger={(n) => modifierQuantite(l.produitId, n)}
                         onMin={() => retirer(l.produitId)}
                       />
 
-                      <div className="w-32 text-right">
+                      <div className="min-w-0 text-right sm:w-32">
                         <p className="font-display text-lg text-graphite">
                           {l.montant} <span className="text-xs text-brume">€ HT</span>
                         </p>

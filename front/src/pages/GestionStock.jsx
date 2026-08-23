@@ -275,7 +275,7 @@ export default function GestionStock() {
           <select
             value={filtreProduit}
             onChange={(e) => setFiltreProduit(e.target.value)}
-            className="champ w-auto"
+            className="champ w-auto max-w-full"
           >
             <option value="">Tous les produits</option>
             {produits.map((p) => (
